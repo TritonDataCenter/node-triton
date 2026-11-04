@@ -8,7 +8,8 @@ Known issues:
 
 ## not yet released
 
-- No changes yet
+- RFD 189 Add `triton instance console` to connect to an instance's serial or
+  zone console. Needs CloudAPI 9.23.0 with console access enabled.
 
 ## 7.18.1
 
